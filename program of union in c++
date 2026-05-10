@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+union Data
+{
+    int intValue;
+    float floatValue;
+    char charValue; 
+};
+int main() 
+{	
+    Data data;    
+    data.intValue = 10;
+    cout << "Data as int: "<<data.intValue<<endl;
+    cout<<"Data as float:"<<data.floatValue<<endl;
+    data.charValue = 'A';
+    cout<<"Data as char:"<<data.charValue<<endl;
+    cout << "Data as int after assigning char: "<<data.intValue<<endl; 
+    return 0;
+}
